@@ -2,6 +2,7 @@ package main
 
 import (
 	"fmt"
+	"os"
 
 	"github.com/kordar/gosms"
 	_ "github.com/kordar/gosms-aliyun" // Register aliyun provider
@@ -12,7 +13,7 @@ func main() {
 	accessKey := os.Getenv("ALIYUN_ACCESS_KEY")
 	secretKey := os.Getenv("ALIYUN_SECRET_KEY")
 
-	signName := ""      // 替换为您的签名
+	signName := ""     // 替换为您的签名
 	templateCode := "" // 替换为您的模板CODE
 
 	if accessKey == "" || secretKey == "" {
@@ -34,8 +35,8 @@ func main() {
 	}
 
 	req := gosms.NewSMSRequest([]string{""}, ""). // 替换为接收手机号
-									WithTemplateID(templateCode).
-									WithTemplateVars(templateVars)
+							WithTemplateID(templateCode).
+							WithTemplateVars(templateVars)
 
 	results, err := provider.SendTemplate(*req)
 	if err != nil {
