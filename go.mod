@@ -2,14 +2,12 @@ module github.com/kordar/gosms-aliyun
 
 go 1.25.5
 
-replace github.com/kordar/gosms => ../gosms
-
 require (
 	github.com/alibabacloud-go/darabonba-openapi/v2 v2.1.15
 	github.com/alibabacloud-go/dysmsapi-20170525/v5 v5.5.0
 	github.com/alibabacloud-go/tea v1.4.0
 	github.com/alibabacloud-go/tea-utils/v2 v2.0.9
-	github.com/kordar/gosms v0.0.0-20260116130834-baaf56decf9b
+	github.com/kordar/gosms v0.0.1
 )
 
 require (
